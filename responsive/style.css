@@ -3,21 +3,25 @@ h4{
 }
 h1{
     color: black;
+    text-align: left;
 }
 
 .card {
-    height: 450px;
-    width: 300px;
-    border: 2px solid black;
-    border-radius: 20px;
-    margin-left: 100px;
-    margin-top: 200px;
-
+  width: 400px;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
 }
-img{
+
+/* img{
     border-radius: 10px;
     border: 2px solid black;
     margin: 10px 0px 0px 10px;
+} */
+ img {
+  width: 100%;
+  border-radius: 25px;
 }
 body{
     background-color: #E8E2D8;
@@ -34,4 +38,10 @@ p {
 }
 #pets{
     display: flex;
+    justify-content: space-evenly;
+}
+@media(max-width:375px){
+    #pets{
+        flex-wrap: wrap;
+    }
 }
