@@ -1,0 +1,29 @@
+.box {
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+
+    text-align: center;
+    /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+    animation: widthAnimate 3s ease-in 0s infinite alternate;
+}
+
+h3 {
+    padding-top: 35px;
+}
+
+@keyframes widthAnimate {
+    from {
+        width: 100px;
+        background-color: yellow;
+        color: black;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    to {
+        width: 300px;
+        background-color: red;
+        color: white;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+}

@@ -1,0 +1,159 @@
+/* #parent{
+     height: 172px;
+    width: 200px;
+    background-color: white;
+    margin-top: 20%;
+    margin-left: 20%;
+    border-radius: 10px;
+    
+}
+.round{
+    height: 150px;
+    width: 150px;
+    background-color: orange;
+    border-radius: 50%;
+     margin: 20px auto; 
+    padding: 10px;
+    margin: 15px;
+    border: 2px solid black;
+}
+.eye{
+    height: 20px;
+    width: 20px;
+    background-color: black;
+    border-radius: 10px;
+    position: relative;
+    top: 40px;
+    left: 30px;
+}
+.eye2{
+    height: 20px;
+    width: 20px;
+    background-color: black;
+    border-radius: 10px;
+    position: relative;
+    top: 20px;
+    left: 100px;
+}
+.mouth{
+      height: 35px;
+    width: 80px;
+    background-color: #ab3436;
+    border-top: 10px;
+   border-radius: 0px 0px 30px 30px;
+    position: relative;
+    top: 60px;
+    left: 35px;
+}
+body{
+    background-color: white;
+    align-items: center;
+}
+.mouth:hover{
+      height: 30px;
+    width: 80px;
+    background-color: black;
+    border-top: 10px;
+   border-radius: 30px 30px 0px 0px;
+    position: relative;
+    top: 40px;
+    left: 35px;
+    transition: 1s;
+}
+.eye:hover{
+    height: 20px;
+    width: 20px;
+    background-color: red;
+    border-radius: 10px;
+    position: relative;
+    top: 40px;
+    left: 30px;
+}
+
+.eye2:hover{
+    height: 20px;
+    width: 20px;
+    background-color: red;
+    border-radius: 10px;
+    position: relative;
+    top: 20px;
+    left: 100px;
+}
+*/
+/* *{
+  box-sizing: border-box;
+}
+
+body{
+  background: yellow;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+} */
+
+/* .card{
+  width: 300px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px solid #e5e7eb;
+}
+.card:hover{
+    transition: 0.5s;
+box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+
+} */
+ /* .card{
+  width: 300px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.card:hover{
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  transform: translateY(-5px);
+}
+
+
+.card h2{
+  margin-bottom: 10px;
+}
+
+
+.card p{
+  color: #555;
+} */
+
+
+
+
+body{
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a;
+}
+
+.container{
+  display: flex;
+  gap: 30px;
+}
+
+.box{
+  width: 80px;
+  height: 80px;
+  background: #38bdf8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0f172a;
+  font-weight: bold;
+  border-radius: 10px;
+}
+

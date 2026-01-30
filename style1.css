@@ -1,0 +1,18 @@
+
+#shadow{
+  height: 600px;
+  width: 1250px;
+  background-color: #234c52;  
+  box-shadow: 5px 5px 20px black;
+  background-image: url(lord.jpg);
+  margin: 10px auto;
+  background-size: cover;
+  color: #c217c2;
+  text-align: center;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: large;
+
+}
+#shadow:hover{
+     box-shadow: 10px 10px 40px #9c27d5;
+}
