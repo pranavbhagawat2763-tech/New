@@ -17,6 +17,7 @@ body {
     width: 340px;
     border-radius: 1rem;
     /*16px */
+    margin-right: 0.5 rem;
 }
 
 .player {
@@ -108,8 +109,8 @@ a {
     background-color: #232323;
     height: 8rem;
     border-radius: 0.75rem;
-    margin: 0.5rem 0 0.5rem 0;
-    padding: 1rem 1.25rem;
+    margin: 0.75rem 0 1.75rem 0;
+    padding: 0.5rem 1rem;
 }
 
 .box-p1{
@@ -118,7 +119,17 @@ a {
 }
 
 .box-p2{
-    font-size: 0.75rem;
+    font-size: 0.85rem;
     opacity: 0.9;
 }
 
+.badge{
+    background-color: #ffff;
+    border: none;
+    border-radius: 100px;
+    padding: 0.25rem 1rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+    height: 2rem;
+    width: fit-content;
+}
